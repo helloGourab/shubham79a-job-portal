@@ -1,3 +1,4 @@
+// src/components/LatestJobCards.jsx
 import React from 'react'
 import { Badge } from './ui/badge'
 import { Ghost } from 'lucide-react'

@@ -1,3 +1,4 @@
+// src/components/Jobs.jsx
 import React, { useEffect, useState } from 'react'
 import Navbar from './shared/Navbar'
 import Footer from './shared/Footer'

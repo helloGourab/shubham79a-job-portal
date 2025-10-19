@@ -1,3 +1,4 @@
+// src/components/admin/JobApplicants.jsx
 import React, { useEffect } from 'react'
 import Navbar from '../shared/Navbar'
 import JobApplicantsTable from './JobApplicantsTable'

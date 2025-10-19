@@ -1,3 +1,4 @@
+// src/components/Job.jsx
 import React from 'react'
 import { Button } from './ui/button'
 import { Bookmark } from 'lucide-react'

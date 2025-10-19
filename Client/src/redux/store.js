@@ -1,3 +1,4 @@
+// src/redux/store.js
 import { combineReducers, configureStore } from "@reduxjs/toolkit";
 import authSlice from "./authSlice";
 import jobSlice from "./jobSlice";

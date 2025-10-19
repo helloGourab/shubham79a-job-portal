@@ -1,3 +1,4 @@
+// src/components/admin/CompanySetup.jsx
 import React, { useEffect, useState } from 'react'
 import Navbar from '../shared/Navbar';
 import { Button } from '../ui/button';

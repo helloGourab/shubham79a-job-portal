@@ -1,3 +1,4 @@
+// src/redux/companySlice.js
 import { createSlice } from "@reduxjs/toolkit";
 
 const companySlice = createSlice({

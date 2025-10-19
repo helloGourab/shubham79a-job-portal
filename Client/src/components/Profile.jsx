@@ -1,3 +1,4 @@
+// src/components/Profile.jsx
 import React, { useState } from 'react'
 import Navbar from './shared/Navbar';
 import { Avatar, AvatarImage } from './ui/avatar';

@@ -1,3 +1,4 @@
+// src/redux/jobSlice.js
 import { createSlice } from "@reduxjs/toolkit";
 
 const jobSlice = createSlice({

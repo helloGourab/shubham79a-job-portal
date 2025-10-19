@@ -1,3 +1,4 @@
+// src/components/admin/CompanyCreate.jsx
 import React, { useState } from 'react'
 import Navbar from '../shared/Navbar'
 import { Label } from '../ui/label'

@@ -1,3 +1,4 @@
+// src/hooks/useGetCompanyById.jsx
 import { setSingleCompany } from '@/redux/companySlice'
 import { COMPANY_API_END_POINT, JOB_API_END_POINT } from '@/utils/constant'
 import axios from 'axios'

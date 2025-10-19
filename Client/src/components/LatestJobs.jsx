@@ -1,3 +1,4 @@
+// src/components/LatestJobs.jsx
 import React from 'react'
 import LatestJobCards from './LatestJobCards';
 import { useSelector } from 'react-redux';

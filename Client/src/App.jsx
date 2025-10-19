@@ -1,3 +1,4 @@
+// src/App.jsx
 
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import Navbar from './components/shared/Navbar'

@@ -1,3 +1,4 @@
+// src/components/HeroSection.jsx
 import React, { useState } from 'react'
 import { Input } from './ui/input'
 import { Search } from 'lucide-react'

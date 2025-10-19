@@ -1,3 +1,4 @@
+// src/hooks/useGetAppliedJobs.jsx
 import { setAllAppliedJobs } from '@/redux/jobSlice';
 import { APPLICANT_API_END_POINT } from '@/utils/constant';
 import axios from 'axios';

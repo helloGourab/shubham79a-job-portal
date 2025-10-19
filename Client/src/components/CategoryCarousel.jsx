@@ -1,3 +1,4 @@
+// src/components/CategoryCarousel.jsx
 import React, { useState } from 'react'
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from './ui/carousel'
 import { Button } from './ui/button'
